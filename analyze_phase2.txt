@@ -1,0 +1,4 @@
+﻿Analyzing cadastro_app...                                       
+
+   info - 'activeColor' is deprecated and shouldn't be used. Use activeThumbColor instead. This feature was deprecated after v3.31.0-2.0.pre - lib\views\event_form_view.dart:193:29 - deprecated_member_use
+
